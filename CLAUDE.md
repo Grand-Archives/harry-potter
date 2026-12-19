@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-**Always respond to the user in Brazilian Portuguese (pt-BR)**, regardless of the language of the conversation, an issue/PR or any file being discussed.
-
 Shared GrandArchives rules (layout, i18n core, how a page works, adding a language) live in the org-level `../CLAUDE.md` and the `add-language` skill.
 
 ## What this is
@@ -19,4 +17,4 @@ The English `data.js` uses Rowling's original UK English names and terms and has
 ## Rules
 
 - Credits (sources, licences such as the font's SIL OFL, image provenance) are mandatory in every language, in `ui.json`.
-- Branch `master`. Never add AI-attribution trailers (`Co-Authored-By`, `Claude-Session`, "Generated with ...") to commits or PRs.
+- Branch `master`.
